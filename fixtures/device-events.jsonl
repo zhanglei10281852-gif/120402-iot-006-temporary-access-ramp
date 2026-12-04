@@ -1,0 +1,15 @@
+{"action":"open","link":"tilt-p31"}
+{"action":"send","link":"tilt-p31","packet":{"kind":"hello","device":"tilt-p31","boot":"b-1","seq":0,"site_error_ms":65}}
+{"action":"open","link":"pads"}
+{"action":"send","link":"pads","packet":{"kind":"hello","device":"pads","boot":"b-1","seq":0,"site_error_ms":65}}
+{"action":"send","link":"tilt-p31","packet":{"device":"tilt-p31","boot":"b-1","seq":1,"tick_ms":1000,"kind":"tilt","plate":"P31","placement":"rack-a","millidegree":4220}}
+{"action":"send","link":"pads","packet":{"device":"pads","boot":"b-1","seq":1,"tick_ms":1000,"kind":"load","plate":"P31","placement":"rack-a","front_n":610,"rear_n":585}}
+{"action":"close","link":"tilt-p31","abrupt":true,"delay_ms":15}
+{"action":"open","link":"tilt-p31"}
+{"action":"send","link":"tilt-p31","packet":{"kind":"hello","device":"tilt-p31","boot":"b-1","seq":0,"site_error_ms":110}}
+{"action":"send","link":"tilt-p31","packet":{"device":"tilt-p31","boot":"b-1","seq":2,"tick_ms":1190,"kind":"tilt","plate":"P31","placement":"rack-a","millidegree":4220,"delayed":true}}
+{"action":"send","link":"pads","packet":{"device":"pads","boot":"b-1","seq":2,"tick_ms":1190,"kind":"load","plate":"P31","placement":"rack-a","front_n":12,"rear_n":742}}
+{"action":"send","link":"tilt-p31","packet":{"device":"tilt-p31","boot":"b-1","seq":3,"tick_ms":1380,"kind":"tilt","plate":"P31","placement":"rack-b","millidegree":-3800}}
+{"action":"send","link":"pads","packet":{"device":"pads","boot":"b-1","seq":3,"tick_ms":1380,"kind":"load","plate":"P31","placement":"rack-b","front_n":488,"rear_n":663}}
+{"action":"close","link":"tilt-p31","delay_ms":15}
+{"action":"close","link":"pads","delay_ms":15}

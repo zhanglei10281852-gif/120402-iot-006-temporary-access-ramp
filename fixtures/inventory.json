@@ -1,0 +1,56 @@
+{
+  "plates": {
+    "P31": {
+      "clear_mm": 920,
+      "length_mm": 1800
+    },
+    "P44": {
+      "clear_mm": 1220,
+      "length_mm": 2400
+    }
+  },
+  "platforms": {
+    "L1": {
+      "turn_mm": 1230
+    },
+    "L2": {
+      "turn_mm": 1500
+    }
+  },
+  "profiles": {
+    "chair-a": {
+      "min_clear_mm": 820,
+      "turn_mm": 1440
+    },
+    "cart": {
+      "min_clear_mm": 880,
+      "turn_mm": 950
+    }
+  },
+  "layouts": {
+    "rack-a": [
+      [
+        "front",
+        "P31",
+        "L1"
+      ],
+      [
+        "L1",
+        "P44",
+        "shop"
+      ]
+    ],
+    "rack-b": [
+      [
+        "front",
+        "P44",
+        "L2"
+      ],
+      [
+        "L2",
+        "P31",
+        "shop"
+      ]
+    ]
+  }
+}

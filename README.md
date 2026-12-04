@@ -7,3 +7,5 @@
 ## 设备报文
 
 压力点使用 N，倾角使用有符号毫度，净宽用 mm。踏板 id 随实物不变。placement 标记设备上报时实物所处的架设编号。板的两端可分别上报接地和压载，测量时点与 staff-inspection 现场观察各自带编号。inventory 中的兼容关系和测试参数仅为本地模拟数据。
+
+现场台架可用 `node lab/bench.mjs <端口> fixtures/bench.json` 单独连接。接收端下发含 action 与 request 的 JSON，台架按 bench.json 配置返回有动作关联的原始设备回读。可另写台架文件变更设备、输出片段、不同观测端和延时。台架不判定商业办理或现场许可。

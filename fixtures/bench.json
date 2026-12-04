@@ -1,0 +1,42 @@
+{
+  "device": "pads",
+  "boot": "pads-03",
+  "hello": [
+    {
+      "kind": "hello",
+      "site_error_ms": 75
+    },
+    {
+      "kind": "load",
+      "plate": "P31",
+      "placement": "rack-a",
+      "front_n": 600,
+      "rear_n": 600
+    }
+  ],
+  "actions": {
+    "verify-plate": [
+      {
+        "kind": "load",
+        "plate": "P31",
+        "placement": "rack-a",
+        "front_n": 40,
+        "rear_n": 725
+      },
+      {
+        "kind": "load",
+        "plate": "P31",
+        "placement": "rack-b",
+        "front_n": 410,
+        "rear_n": 700,
+        "delay_ms": 15
+      },
+      {
+        "kind": "staff-inspection",
+        "point": "L2",
+        "placement": "rack-b",
+        "rear_pad_visible": true
+      }
+    ]
+  }
+}

@@ -1,0 +1,38 @@
+{
+  "thresholds": {
+    "support_min_n": 100,
+    "max_slope_grade": 0.08333333333333333,
+    "pair_tick_ms": 2000
+  },
+  "slots": ["08:00", "08:30", "09:00", "09:30", "10:00", "10:30", "11:00"],
+  "posts": [
+    { "id": "front-post", "name": "门口起点值守点", "role": "start", "node": "front" },
+    { "id": "corner-L1", "name": "L1转角值守点", "role": "corner", "node": "L1" },
+    { "id": "corner-L2", "name": "L2转角值守点", "role": "corner", "node": "L2" }
+  ],
+  "bypasses": [
+    {
+      "id": "bypass-east-L1",
+      "from": "front",
+      "to": "L1",
+      "clear_mm": 860,
+      "turn_mm": 1180,
+      "available": true,
+      "note": "大门东侧廊绕行线；返潮堆货时可能被挪用"
+    }
+  ],
+  "routes": {
+    "wheelchair-exit": {
+      "label": "轮椅离楼完整路径：门口→当前转角平台",
+      "needs": ["plate-slope", "plate-bearing", "plate-clear", "platform-turn"]
+    },
+    "shop-side": {
+      "label": "店铺一侧坡台卸货：转角平台→店铺",
+      "needs": ["plate-slope", "plate-bearing", "plate-clear", "platform-turn"]
+    },
+    "door-through": {
+      "label": "只能从门口过的贯穿卸货：门口→转角→店铺",
+      "needs": ["plate-slope", "plate-bearing", "plate-clear", "platform-turn"]
+    }
+  }
+}
